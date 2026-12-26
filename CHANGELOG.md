@@ -2,6 +2,16 @@
 
 Terbaru di atas. Setiap feedback pemilik yang mengubah aturan skill dicatat di sini: tanggal, inti feedback, perubahan, dan berkas. Jangan menaruh secret di changelog.
 
+## 2026-12-26 — v1.4
+
+**Feedback pemilik:** hapus `hoper-powerfull-generate-new` dan `hoper-powerfull-style` beserta repo GitHub-nya; pakai `hoper-powerfull-gen-integrated` saja; push skill baru ke Studio-Hoper.
+
+**Perubahan:**
+- Managed skill `hoper-powerfull-style` dan `hoper-powerfull-generate-new` dihapus dari `~/.omp/agent/managed-skills/`; repo GitHub `Studio-Hoper/hoper-powerfull-style` dan `Studio-Hoper/hoper-powerfull-generate-new` dihapus.
+- Referensi di managed skill `hoper-powerfull-redesign` diarahkan ke `hoper-template` (taste) dan `hoper-powerfull-gen-integrated` (DB/produk baru).
+- Skill baru dipublikasikan ke https://github.com/Studio-Hoper/hoper-powerfull-gen-integrated (branch `main`), berisi `SKILL.md`, `README.md`, `CHANGELOG.md`, `env.example`, `references/*`, `scripts/new-env.mjs`, `scripts/check-env.mjs`.
+- Verifikasi: file master `~/.config/hoper/generate-new.env` mode 600 dan di luar repo; pemindaian nilai secret di folder skill/repo = 0 hit; test `new-env.mjs`/`check-env.mjs` OK; skill list hanya `hoper-powerfull-gen-integrated`.
+
 ## 2026-12-26 — v1.3
 
 **Feedback/permintaan pemilik:** minta skill dikritisi oleh agent (spawn reviewer) dan perbaiki yang kurang; key/env dijadikan satu `.env` per klien (draft memakai key sandbox DOKU + RajaOngkir bersama, production setelah deal); UI/taste tetap `hoper-template`; tanpa `ubk_probe`/`bjac_store`; persistensi restart; DOKU & RajaOngkir punya berkas referensi sendiri; changelog.
